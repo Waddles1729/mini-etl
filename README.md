@@ -36,9 +36,18 @@ loaded -> out/clean.parquet
 --- data quality ---
   in/out/dropped : 6 / 4 / 2
   duplicate ids  : 0
-  highest null%  : signup_date=25%, amount=25%, id=0%
+  highest null%  : signup_date=50%, amount=25%, id=0%
   status         : OK
 ```
+
+The cleaned rows (de-duplicated, normalized, typed, with a derived `amount_tier`):
+
+| id | name | email | amount | signup_date | amount_tier |
+|----|------|-------|--------|-------------|-------------|
+| 1 | 山田太郎 | taro@example.com | 12000 | 2025-01-05 | mid |
+| 2 | 鈴木花子 | hanako@example.com | 8500 |  | mid |
+| 3 | 佐藤一郎 | ichiro@example.com |  |  | none |
+| 4 | 田中二郎 | jiro@example.com | 3200 | 2025-03-01 | low |
 
 `out/dq_report.json` contains the full machine-readable report (row counts, per-column null rates, duplicate count, amount stats).
 
