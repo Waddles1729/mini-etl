@@ -1,0 +1,7 @@
+id,name,email,amount,signup_date
+1, 山田太郎 ,TARO@Example.com,"12,000円",2025-01-05
+2,鈴木花子, hanako@example.com ,"¥8,500",2025/02/11
+3,佐藤一郎,ICHIRO@example.com,,not a date
+2,鈴木花子,hanako@example.com,8500,2025-02-11
+4, 田中二郎,jiro@example.com,"3,200",2025-03-01
+,no id,bad@example.com,5000,2025-03-02
